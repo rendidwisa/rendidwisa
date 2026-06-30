@@ -27,6 +27,8 @@
 DNS vulnerability scanner & potential subdomain takeover detector.  
 Built to automate reconnaissance and uncover misconfigured DNS records before they can be exploited.
 
+**[triox](https://github.com/rendidwisa/triox)**
+Heuristic-first endpoint prioritization engine for web/API recon.
 ---
 
 ### 💻 Tech Stack
